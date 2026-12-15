@@ -1,0 +1,15 @@
+{
+  "client_id": "https://w1nter5n0w.github.io/dsh-elevenlabs-mcp-oauth/elevenlabs-dsh-client-metadata.json",
+  "client_name": "DeepSeek Harness",
+  "redirect_uris": [
+    "http://127.0.0.1:52009/mcp/oauth/callback/24efcd54788dbd55d8ed85f4b5c04f7f161ef5f81b54a75fa82b6da2055589e5"
+  ],
+  "grant_types": [
+    "authorization_code",
+    "refresh_token"
+  ],
+  "response_types": [
+    "code"
+  ],
+  "token_endpoint_auth_method": "none"
+}
